@@ -1,43 +1,30 @@
-# سلام، من علیرضا منصوری هستم 👋
+# Hi, I'm Alireza Mansouri 👋
 
-### توسعه‌دهنده بک‌اند | Python · Django · Django REST Framework
+**Junior Django Backend Developer** based in Tehran, focused on building modular, well-tested REST APIs with Python, Django, and Django REST Framework.
 
-روی طراحی و توسعه‌ی وب‌اپلیکیشن‌ها و APIهای قابل نگهداری با پایتون و جنگو تمرکز دارم. به طراحی درست دسترسی‌ها، معماری API، تست خودکار و نوشتن کد خوانا علاقه‌مندم.
+---
 
-📍 تهران، ایران
+### 🛠 Tech Stack
+- **Backend & APIs:** Python, Django 5, Django REST Framework (DRF), SimpleJWT, `drf-spectacular` (OpenAPI / Swagger), `django-filter`, `django-environ`, Gunicorn
+- **Databases & Async:** PostgreSQL, SQLite, Redis, Celery, Flower
+- **Testing & Code Quality:** `pytest`, `pytest-django`, Ruff, Locust (load testing), GitHub Actions (CI)
+- **DevOps & Tools:** Docker, Docker Compose, Git, GitHub, WhiteNoise, Linux CLI
 
-## پروژه‌ی اصلی
+---
 
-### [DevFlow — سامانه مدیریت فضای کاری و وظایف](https://github.com/sinamansoury/DevFlow)
+### 🚀 Featured Project
 
-[![CI](https://github.com/sinamansoury/DevFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/sinamansoury/DevFlow/actions/workflows/ci.yml)
+#### [DevFlow](https://github.com/sinamansoury/DevFlow) — Multi-Tenant Workspace & Task Management API
+- Modular 6-app Django 5 / DRF backend (`users`, `workspace`, `project`, `task`, `audit`, `notifications`) with **18 API endpoints** and Swagger UI (`drf-spectacular`).
+- **SimpleJWT** authentication with login/register throttling and workspace-level **Owner/Member RBAC** preventing unauthorized access and mass assignment.
+- Indexed **Audit Log** tracking 6 resource actions, plus **Celery + Redis + Flower** for async background tasks.
+- ORM query optimization (`select_related` / `prefetch_related`), containerized 5-service **Docker Compose** stack with **PostgreSQL 16**, and automated **`pytest-django`** suites running on **GitHub Actions CI**.
 
-بک‌اند Django REST Framework با فرانت‌اند React (Vite)؛ پروژه‌ی اصلی پورتفولیوی من.
+---
 
-- احراز هویت با JWT و محدودسازی نرخ درخواست برای ورود و ثبت‌نام
-- مدیریت Workspace، Project، Task و اعضا با نقش‌های Owner و Member
-- Audit Log برای عملیات مهم، شامل حذف‌ها
-- نوتیفیکیشن اختصاص Task با Celery و Redis
-- فیلتر، جست‌وجو، مرتب‌سازی و صفحه‌بندی APIها، همراه با مستندات Swagger / OpenAPI
-- حدود ۹۰ تست خودکار با pytest روی PostgreSQL و CI با GitHub Actions
-- اجرای کامل با Docker Compose (PostgreSQL، Redis، Celery، Flower) و تست بار با Locust
-
-## مهارت‌ها و ابزارها
-
-- **زبان و بک‌اند:** Python، Django، Django REST Framework
-- **API و امنیت:** طراحی REST API، احراز هویت JWT، مجوزها و کنترل دسترسی
-- **پایگاه داده و صف:** PostgreSQL، Redis، Celery
-- **تست و کیفیت کد:** pytest، Ruff، GitHub Actions
-- **ابزارها:** Git، Docker، Docker Compose، Locust
-- **آشنایی تکمیلی:** JavaScript، React، HTML و CSS
-
-## تمرکز فعلی
-
-- بهبود طراحی API و کنترل دسترسی
-- افزایش کیفیت تست‌ها و اطمینان از رفتار صحیح بک‌اند
-- مستندسازی شفاف و قابل استفاده‌ی پروژه‌ها
-
-## پروژه‌های تمرینی قدیمی‌تر
+### 📚 Currently Learning
+- **Machine Learning** — Supervised/unsupervised learning fundamentals and Python ML workflows
+- **CompTIA Network+** — TCP/IP, DNS/HTTP, routing, and network security fundamentals
 
 این مخزن‌ها از اوایل مسیر یادگیری من هستند و برای تمرین ساخته شده‌اند؛ برای قضاوت درباره‌ی کارم بیشتر به DevFlow نگاه کنید.
 
