@@ -26,7 +26,7 @@
 - **Machine Learning** — Supervised/unsupervised learning fundamentals and Python ML workflows
 - **CompTIA Network+** — TCP/IP, DNS/HTTP, routing, and network security fundamentals
 
-این مخزن‌ها از اوایل مسیر یادگیری من هستند و برای تمرین ساخته شده‌اند؛ برای قضاوت درباره‌ی کارم بیشتر به DevFlow نگاه کنید.
+این مخزن‌ها از اوایل مسیر یادگیری من هستند و برای تمرین ساخته شده‌اند.
 
 - [TebLink](https://github.com/sinamansoury/TebLink): پروژه‌ی جنگو برای اطلاعات پزشکان، تخصص‌ها و نوبت‌دهی
 - [django](https://github.com/sinamansoury/django): فروشگاه و اجاره با حساب کاربری، محصولات و سفارش
